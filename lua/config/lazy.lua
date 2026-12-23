@@ -33,6 +33,11 @@ require("lazy").setup({
     -- your own plugins: every file in lua/plugins/
     { import = "plugins" },
   },
+  dev = {
+    path = "~/Projects/personal",
+    patterns = { "octoant" },
+    fallback = true,
+  },
   change_detection = {
 		notify = false,
 	},
